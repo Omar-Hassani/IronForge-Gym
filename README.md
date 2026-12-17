@@ -76,6 +76,10 @@ The whole UI works in **Arabic (RTL)** and **English (LTR)**, and you can switch
 
 <table>
 <tr>
+<td width="50%"><img src="docs/screenshots/member-overview.jpg" alt="Member dashboard"/><p align="center"><b>Member dashboard with renewal alert</b></p></td>
+<td width="50%"><img src="docs/screenshots/member-subscription.jpg" alt="Member membership"/><p align="center"><b>Membership status and renewal</b></p></td>
+</tr>
+<tr>
 <td width="50%"><img src="docs/screenshots/member-progress.jpg" alt="Member progress"/><p align="center"><b>Member progress charts</b></p></td>
 <td width="50%"><img src="docs/screenshots/member-workout.jpg" alt="Member workout plan"/><p align="center"><b>Member weekly workout plan</b></p></td>
 </tr>
