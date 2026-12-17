@@ -1,0 +1,887 @@
+{
+  "common": {
+    "loading": "Loading…",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "viewAll": "View all",
+    "all": "All",
+    "minutes": "min",
+    "optional": "optional",
+    "pagination": "Pagination",
+    "previous": "Previous",
+    "next": "Next",
+    "skipToContent": "Skip to content",
+    "close": "Close",
+    "status": "Status",
+    "edit": "Edit",
+    "delete": "Delete",
+    "saveChanges": "Save changes",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "nav": {
+    "home": "Home",
+    "programs": "Programs",
+    "trainers": "Trainers",
+    "plans": "Membership",
+    "schedule": "Schedule",
+    "transformations": "Transformations",
+    "blog": "Blog",
+    "contact": "Contact",
+    "main": "Main navigation",
+    "dashboard": "Dashboard",
+    "logout": "Log out",
+    "login": "Log in",
+    "join": "Join now",
+    "menu": "Menu"
+  },
+  "footer": {
+    "about": "IronForge is a hardcore bodybuilding gym built for people who are serious about results — elite coaching, premium equipment and a community that pushes you further.",
+    "quickLinks": "Quick links",
+    "contact": "Contact us",
+    "startToday": "Start today",
+    "startTodayText": "Your first assessment is on us. Pick a plan and start your transformation this week.",
+    "rights": "All rights reserved.",
+    "tagline": "Forged in iron. Built by discipline."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Bodybuilding & strength gym",
+      "title1": "Build the body",
+      "title2": "you deserve",
+      "subtitle": "Elite coaches, science-based programs and nutrition plans designed to push you past your limits — whatever your starting point.",
+      "cta": "Start your journey",
+      "secondary": "Explore programs"
+    },
+    "stats": {
+      "years": "Years of experience",
+      "members": "Active members",
+      "trainers": "Expert coaches",
+      "classes": "Weekly classes"
+    },
+    "about": {
+      "years": "Years forging champions",
+      "eyebrow": "About us",
+      "title": "More than a gym —",
+      "highlight": "a forge for champions",
+      "text": "We combine proven bodybuilding methods with modern sports science. Every member gets a personal plan, a coach who tracks their progress, and a community that keeps them accountable.",
+      "cta": "Meet the coaches"
+    },
+    "features": {
+      "coaches": {
+        "title": "Certified coaches",
+        "text": "Competitors and specialists who've walked the path."
+      },
+      "equipment": {
+        "title": "Premium equipment",
+        "text": "Competition-grade machines, racks and free weights."
+      },
+      "nutrition": {
+        "title": "Nutrition plans",
+        "text": "Meal plans with macros tailored to your goal."
+      },
+      "tracking": {
+        "title": "Progress tracking",
+        "text": "Charts for your weight and measurements over time."
+      }
+    },
+    "programs": {
+      "eyebrow": "Training programs",
+      "title": "Programs built for",
+      "highlight": "every goal",
+      "subtitle": "Bulking, cutting, raw strength or just getting started — follow a proven plan."
+    },
+    "trainers": {
+      "eyebrow": "Our team",
+      "title": "Train with",
+      "highlight": "the best",
+      "subtitle": "Our coaches have competed, coached champions and transformed hundreds of members."
+    },
+    "plans": {
+      "eyebrow": "Membership",
+      "title": "Choose your",
+      "highlight": "plan",
+      "subtitle": "Simple pricing. No hidden fees. Upgrade or renew any time."
+    },
+    "transformations": {
+      "eyebrow": "Real results",
+      "title": "Member",
+      "highlight": "transformations",
+      "subtitle": "Drag the slider to see the before and after."
+    },
+    "cta": {
+      "title": "Ready to transform?",
+      "text": "Join today and get a free fitness assessment and your first personalised workout plan.",
+      "button": "Create your account"
+    },
+    "testimonials": {
+      "eyebrow": "Testimonials",
+      "title": "What our members",
+      "highlight": "say"
+    },
+    "blog": {
+      "eyebrow": "From the blog",
+      "title": "Training",
+      "highlight": "tips"
+    }
+  },
+  "programs": {
+    "title": "Training programs",
+    "subtitle": "Structured, progressive programs designed by our coaches for every level and goal.",
+    "level": "Level",
+    "allLevels": "All levels",
+    "empty": "No programs match your filters.",
+    "weeks": "weeks",
+    "week": "week",
+    "back": "Back to programs",
+    "sessionsPerWeek": "sessions per week",
+    "startNow": "Start this program",
+    "askCoach": "Ask a coach",
+    "notFound": "Program not found."
+  },
+  "trainers": {
+    "title": "Our trainers",
+    "subtitle": "Meet the coaches who will guide, push and support you every step of the way.",
+    "search": "Search by name or specialty…",
+    "empty": "No trainers found.",
+    "years": "yrs",
+    "back": "All trainers",
+    "yearsExperience": "Years of experience",
+    "about": "About",
+    "classes": "Weekly classes",
+    "noClasses": "No group classes scheduled at the moment.",
+    "trainWith": "Train with {{name}}",
+    "notFound": "Trainer not found."
+  },
+  "plans": {
+    "title": "Membership plans",
+    "subtitle": "Pick the plan that fits your goals. Every plan includes full gym access and a free assessment.",
+    "empty": "No plans are available right now.",
+    "popular": "Most popular",
+    "forMonths": "for {{count}} month(s)",
+    "month": "month",
+    "choose": "Choose plan",
+    "benefits": {
+      "noContract": {
+        "title": "No long contracts",
+        "text": "Renew when you want. Your plan, your rules."
+      },
+      "freeAssessment": {
+        "title": "Free assessment",
+        "text": "A body-composition scan and goal-setting session."
+      },
+      "support": {
+        "title": "Coach support",
+        "text": "Questions about training or nutrition? We're here."
+      }
+    },
+    "questions": "Still have questions?",
+    "questionsText": "Talk to our team — we'll help you pick the right plan for your goals.",
+    "sets": "Sets",
+    "reps": "Reps",
+    "rest": "Rest",
+    "video": "Video",
+    "coach": "Coach",
+    "since": "Since",
+    "trainingDays": "training days"
+  },
+  "schedule": {
+    "title": "Class schedule",
+    "subtitle": "Group classes for every level. Book your spot — places are limited.",
+    "thisWeek": "This week",
+    "nextWeek": "Next week",
+    "loginToBook": "Log in as a member to book classes",
+    "empty": "No classes scheduled.",
+    "classes": "classes",
+    "full": "Full",
+    "spotsLeft": "{{count}} spots left",
+    "booked": "Booked",
+    "book": "Book now",
+    "noClassesDay": "No classes",
+    "bookedSuccess": "Class booked successfully.",
+    "cancelTitle": "Cancel booking?",
+    "cancelMessage": "Your spot in \"{{title}}\" will be released.",
+    "cancelledSuccess": "Booking cancelled."
+  },
+  "transformations": {
+    "title": "Transformations",
+    "subtitle": "Real members. Real results. Your story could be next.",
+    "hint": "Drag the slider on each photo to compare before and after.",
+    "empty": "No transformations yet.",
+    "inWeeks": "{{count}} weeks",
+    "yourTurn": "Your transformation starts today",
+    "before": "Before",
+    "after": "After",
+    "compare": "Compare before and after"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Training, nutrition and mindset tips from our coaches.",
+    "search": "Search articles…",
+    "empty": "No articles found.",
+    "readMore": "Read more",
+    "back": "All articles",
+    "minRead": "{{count}} min read",
+    "ctaTitle": "Put it into practice",
+    "ctaText": "Get a coach-designed plan and train with us.",
+    "notFound": "Article not found."
+  },
+  "contact": {
+    "title": "Contact us",
+    "subtitle": "Questions about memberships, personal training or classes? We'd love to hear from you.",
+    "whatsapp": "Chat on WhatsApp",
+    "whatsappText": "Hi! I'd like to know more about joining the gym.",
+    "formTitle": "Send us a message",
+    "formSubtitle": "We usually reply within one business day.",
+    "sentTitle": "Message sent!",
+    "sentText": "Thanks for reaching out — we'll get back to you soon.",
+    "sendAnother": "Send another message",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send message",
+    "map": "Gym location map",
+    "address": "Address",
+    "hours": "Opening hours"
+  },
+  "auth": {
+    "quote": "No pain, no gain.",
+    "quoteText": "Track your workouts, follow your nutrition plan and book classes — all in one place.",
+    "email": "Email",
+    "password": "Password",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "phone": "Phone number",
+    "confirmPassword": "Confirm password",
+    "newPassword": "New password",
+    "passwordHint": "At least 8 characters with uppercase, lowercase, a number and a symbol.",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "backToLogin": "Back to login",
+    "login": {
+      "title": "Welcome back",
+      "subtitle": "Log in to your account to continue.",
+      "forgot": "Forgot password?",
+      "submit": "Log in",
+      "noAccount": "Don't have an account?",
+      "register": "Create one",
+      "demo": "Demo accounts",
+      "welcome": "Welcome back, {{name}}!"
+    },
+    "register": {
+      "title": "Join IronForge",
+      "subtitle": "Create your member account in less than a minute.",
+      "submit": "Create account",
+      "haveAccount": "Already a member?",
+      "login": "Log in",
+      "welcome": "Welcome to IronForge, {{name}}!"
+    },
+    "forgot": {
+      "title": "Forgot password",
+      "subtitle": "Enter your email and we'll send you a reset link.",
+      "submit": "Send reset link",
+      "sent": "If an account exists for this email, a password reset link has been sent. Check your inbox."
+    },
+    "reset": {
+      "title": "Reset password",
+      "subtitle": "Choose a new password for your account.",
+      "invalidLink": "This reset link is invalid or incomplete. Please request a new one.",
+      "submit": "Reset password",
+      "success": "Your password has been reset. You can now log in."
+    }
+  },
+  "validation": {
+    "required": "This field is required.",
+    "email": "Enter a valid email address.",
+    "minLength": "Must be at least {{length}} characters.",
+    "maxLength": "Must be at most {{length}} characters.",
+    "min": "Must be at least {{min}}.",
+    "max": "Must be at most {{max}}.",
+    "pattern": "Invalid format.",
+    "passwordStrength": "Use 8+ characters with uppercase, lowercase, a number and a symbol.",
+    "mismatch": "Passwords do not match.",
+    "invalid": "Invalid value."
+  },
+  "errors": {
+    "sessionExpired": "Your session has expired. Please log in again.",
+    "unexpected": "Something went wrong. Please try again.",
+    "network": "Cannot reach the server. Check your connection and try again.",
+    "forbidden": "You don't have permission to do that.",
+    "tooManyRequests": "Too many requests. Please wait a moment and try again.",
+    "server": "A server error occurred. Please try again later."
+  },
+  "enums": {
+    "goal": {
+      "Bulking": "Bulking",
+      "Cutting": "Cutting",
+      "Strength": "Strength",
+      "Beginner": "Beginner"
+    },
+    "level": {
+      "Beginner": "Beginner",
+      "Intermediate": "Intermediate",
+      "Advanced": "Advanced"
+    },
+    "muscle": {
+      "Chest": "Chest",
+      "Back": "Back",
+      "Shoulders": "Shoulders",
+      "Biceps": "Biceps",
+      "Triceps": "Triceps",
+      "Forearms": "Forearms",
+      "Abs": "Abs",
+      "Quads": "Quads",
+      "Hamstrings": "Hamstrings",
+      "Glutes": "Glutes",
+      "Calves": "Calves",
+      "FullBody": "Full body",
+      "Cardio": "Cardio"
+    },
+    "payment": {
+      "Cash": "Cash",
+      "CreditCard": "Credit card",
+      "BankTransfer": "Bank transfer",
+      "Wallet": "Mobile wallet",
+      "Online": "Online"
+    },
+    "fitnessGoal": {
+      "LoseWeight": "Lose weight",
+      "BuildMuscle": "Build muscle",
+      "Strength": "Strength",
+      "Endurance": "Endurance",
+      "GeneralFitness": "General fitness"
+    },
+    "gender": {
+      "Male": "Male",
+      "Female": "Female"
+    }
+  },
+  "days": {
+    "Sunday": "Sunday",
+    "Monday": "Monday",
+    "Tuesday": "Tuesday",
+    "Wednesday": "Wednesday",
+    "Thursday": "Thursday",
+    "Friday": "Friday",
+    "Saturday": "Saturday"
+  },
+  "seo": {
+    "home": {
+      "title": "Bodybuilding & Strength Gym",
+      "description": "IronForge Gym — elite bodybuilding coaching, training programs, nutrition plans and group classes. Start your transformation today."
+    },
+    "programs": {
+      "title": "Training Programs",
+      "description": "Bulking, cutting, strength and beginner programs designed by certified coaches."
+    },
+    "trainers": {
+      "title": "Our Trainers",
+      "description": "Meet IronForge's certified bodybuilding, strength and nutrition coaches."
+    },
+    "plans": {
+      "title": "Membership Plans & Pricing",
+      "description": "Flexible gym membership plans with full access, classes, coaching and nutrition."
+    },
+    "schedule": {
+      "title": "Weekly Class Schedule",
+      "description": "See this week's group classes and book your spot online."
+    },
+    "transformations": {
+      "title": "Member Transformations",
+      "description": "Before and after transformations from real IronForge members."
+    },
+    "blog": {
+      "title": "Blog – Training & Nutrition Tips",
+      "description": "Articles on muscle building, fat loss, strength and nutrition from our coaches."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "description": "Get in touch with IronForge Gym — location, phone, WhatsApp and contact form."
+    },
+    "login": {
+      "title": "Log in"
+    },
+    "register": {
+      "title": "Create account"
+    },
+    "forgot": {
+      "title": "Forgot password"
+    },
+    "reset": {
+      "title": "Reset password"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you're looking for doesn't exist or has been moved.",
+    "back": "Back to home"
+  },
+  "dashboard": {
+    "member": "Member area",
+    "trainer": "Trainer area",
+    "admin": "Admin area",
+    "welcome": "Welcome, {{name}}",
+    "comingSoon": "Your dashboard is being built and will be available in the next update.",
+    "hello": "Hello, {{name}} 👋",
+    "nav": {
+      "website": "View website"
+    }
+  },
+  "status": {
+    "Active": "Active",
+    "Pending": "Pending",
+    "Expired": "Expired",
+    "Cancelled": "Cancelled",
+    "Completed": "Completed",
+    "Failed": "Failed",
+    "Refunded": "Refunded",
+    "Booked": "Booked",
+    "Attended": "Attended",
+    "NoShow": "No-show",
+    "None": "No membership"
+  },
+  "upload": {
+    "choose": "Choose image",
+    "remove": "Remove",
+    "hint": "JPG, PNG or WebP · max 5 MB",
+    "tooLarge": "The image must be 5 MB or smaller."
+  },
+  "progress": {
+    "weightChart": "Body weight",
+    "bodyFatChart": "Body fat",
+    "measurementsChart": "Body measurements",
+    "weight": "Weight",
+    "bodyFat": "Body fat",
+    "chest": "Chest",
+    "arms": "Arms",
+    "waist": "Waist",
+    "thighs": "Thighs",
+    "date": "Date",
+    "photo": "Progress photo",
+    "notes": "Notes"
+  },
+  "nutrition": {
+    "calories": "Calories",
+    "protein": "Protein",
+    "carbs": "Carbs",
+    "fat": "Fat",
+    "target": "Daily target"
+  },
+  "payments": {
+    "date": "Date",
+    "amount": "Amount",
+    "method": "Method",
+    "reference": "Reference"
+  },
+  "profile": {
+    "changePassword": "Change password",
+    "currentPassword": "Current password",
+    "updatePassword": "Update password",
+    "passwordChanged": "Password changed successfully.",
+    "subtitle": "Manage your personal information and account security.",
+    "bodyInfo": "Body & goals",
+    "height": "Height",
+    "dateOfBirth": "Date of birth",
+    "gender": "Gender",
+    "goal": "Goal",
+    "summary": "Account summary",
+    "memberSince": "Member since",
+    "trainer": "Coach",
+    "age": "Age",
+    "saved": "Profile saved."
+  },
+  "member": {
+    "nav": {
+      "overview": "Overview",
+      "subscription": "Membership",
+      "workout": "Workout plan",
+      "nutrition": "Nutrition",
+      "classes": "Classes",
+      "progress": "Progress",
+      "payments": "Payments",
+      "profile": "Profile"
+    },
+    "overview": {
+      "eyebrow": "Member dashboard",
+      "daysLeft": "Days remaining",
+      "noPlan": "No active membership",
+      "currentWeight": "Current weight",
+      "upcomingClasses": "Upcoming classes",
+      "bodyFat": "Body fat",
+      "todayWorkout": "Today's workout",
+      "fullPlan": "Full plan",
+      "myClasses": "My classes",
+      "bookClass": "Book a class",
+      "noBookings": "No upcoming bookings."
+    },
+    "alerts": {
+      "expiringTitle": "Your membership ends in {{days}} day(s)",
+      "expiringText": "Renew now to keep training without interruption.",
+      "renewNow": "Renew now",
+      "noMembershipTitle": "You don't have an active membership",
+      "noMembershipText": "Choose a plan to unlock classes, coaching and your training plans.",
+      "choosePlan": "Choose a plan",
+      "pending": "Your request for the {{plan}} plan is pending. It will be activated once the gym confirms your payment."
+    },
+    "workout": {
+      "noPlan": "No workout plan assigned yet.",
+      "noPlanText": "Your coach will create a personalised weekly plan for you soon.",
+      "restDay": "Rest day",
+      "restDayText": "Recovery is part of the process — stretch, hydrate and sleep well.",
+      "today": "Today",
+      "noDay": "Nothing scheduled for this day."
+    },
+    "nutrition": {
+      "noPlan": "No nutrition plan assigned yet.",
+      "noPlanText": "Your coach will prepare a meal plan tailored to your goal."
+    },
+    "subscription": {
+      "subtitle": "Your membership status, renewals and history.",
+      "current": "Current membership",
+      "start": "Start date",
+      "end": "End date",
+      "paid": "Paid",
+      "upcoming": "Next membership (renewal)",
+      "pendingTitle": "Awaiting payment confirmation",
+      "renewHint": "Renewals start automatically the day after your current membership ends.",
+      "renewTitle": "Renew or upgrade",
+      "chooseTitle": "Choose your plan",
+      "chooseText": "Select a plan and payment method. Your request is confirmed by the gym team.",
+      "pendingBlock": "You already have a pending request. You can request another plan once it is confirmed or cancelled.",
+      "paymentMethod": "Payment method",
+      "submit": "Request membership",
+      "paymentNote": "Pay at the front desk or by your selected method — the membership is activated once payment is confirmed.",
+      "history": "Membership history",
+      "plan": "Plan",
+      "noHistory": "No memberships yet.",
+      "requested": "Request submitted."
+    },
+    "classes": {
+      "subtitle": "Book group classes and manage your bookings.",
+      "tabs": {
+        "book": "Book a class",
+        "upcoming": "Upcoming",
+        "past": "History"
+      },
+      "noUpcoming": "You have no upcoming bookings.",
+      "noPast": "No past classes yet."
+    },
+    "progress": {
+      "subtitle": "Track your weight and measurements over time.",
+      "add": "Add entry",
+      "edit": "Edit entry",
+      "empty": "No progress entries yet",
+      "emptyText": "Log your weight and measurements regularly to see your progress charts.",
+      "startWeight": "Starting weight",
+      "change": "Change",
+      "fatChange": "Body fat change",
+      "history": "All entries",
+      "updated": "Entry updated.",
+      "added": "Entry added.",
+      "deleteTitle": "Delete entry?",
+      "deleteText": "This progress entry will be permanently removed.",
+      "deleted": "Entry deleted."
+    },
+    "payments": {
+      "subtitle": "All payments made for your memberships.",
+      "empty": "No payments yet."
+    }
+  },
+  "trainer": {
+    "nav": {
+      "overview": "Overview",
+      "members": "My members",
+      "schedule": "My schedule",
+      "profile": "Profile"
+    },
+    "overview": {
+      "eyebrow": "Trainer dashboard",
+      "members": "Assigned members",
+      "activeCount": "{{count}} with active membership",
+      "classes": "Classes per week",
+      "bookings": "Bookings this week",
+      "needPlans": "Need a workout plan",
+      "needNutrition": "{{count}} need a nutrition plan",
+      "missingPlans": "{{count}} of your members have no active workout plan.",
+      "reviewMembers": "Review members",
+      "upcoming": "Upcoming classes",
+      "noClasses": "No classes scheduled.",
+      "recent": "Recent progress",
+      "noActivity": "No progress logged yet."
+    },
+    "members": {
+      "subtitle": "Members assigned to you and their progress.",
+      "search": "Search members…",
+      "empty": "No members assigned to you yet.",
+      "hasWorkout": "Workout plan",
+      "noWorkout": "No workout plan",
+      "hasNutrition": "Nutrition plan",
+      "noNutrition": "No nutrition plan",
+      "lastEntry": "Last entry",
+      "back": "All members",
+      "noProgress": "This member has not logged any progress yet."
+    },
+    "plans": {
+      "workout": "Workout plans",
+      "nutrition": "Nutrition plans",
+      "new": "New",
+      "noWorkout": "No workout plans yet.",
+      "noNutrition": "No nutrition plans yet.",
+      "meals": "meals",
+      "deleted": "Plan deleted.",
+      "deleteTitle": "Delete plan?",
+      "deleteText": "\"{{title}}\" will be permanently deleted.",
+      "backToMember": "Back to member",
+      "editWorkout": "Edit workout plan",
+      "newWorkout": "New workout plan",
+      "forMember": "For {{name}}",
+      "title": "Plan title",
+      "titlePlaceholder": "e.g. Push / Pull / Legs – Hypertrophy",
+      "active": "Active plan",
+      "activeHint": "Replaces the member’s current active plan",
+      "addDay": "Add day",
+      "allDaysAdded": "All days added",
+      "dayTitlePlaceholder": "Day focus, e.g. Chest & Triceps",
+      "dayNeedsExercise": "Add at least one exercise, or mark this day as a rest day.",
+      "addExercise": "Add exercise",
+      "noDays": "Add the training days for this plan.",
+      "save": "Save plan",
+      "pickExercise": "Exercise library",
+      "searchExercise": "Search exercises…",
+      "noExercises": "No exercises found.",
+      "exerciseAdded": "{{name}} added.",
+      "dayEmptyError": "{{day}} has no exercises. Add exercises or mark it as a rest day.",
+      "saved": "Plan saved.",
+      "editNutrition": "Edit nutrition plan",
+      "newNutrition": "New nutrition plan",
+      "nutritionPlaceholder": "e.g. Lean bulk – 2,900 kcal",
+      "calorieGap": "Meals total differs from the daily target by {{diff}} kcal.",
+      "mealName": "Meal name",
+      "mealDescription": "Foods and quantities, e.g. 200g chicken breast, 150g rice, salad",
+      "addMeal": "Add meal",
+      "breakfast": "Breakfast",
+      "lunch": "Lunch",
+      "dinner": "Dinner",
+      "noMeals": "Add at least one meal."
+    },
+    "schedule": {
+      "subtitle": "Your classes and who is coming.",
+      "week0": "Last week",
+      "week1": "This week",
+      "week2": "Next week",
+      "roster": "Bookings",
+      "booked": "{{count}} of {{capacity}} spots booked",
+      "attended": "Attended",
+      "noShow": "No-show",
+      "noBookings": "No bookings for this session.",
+      "attendanceLater": "Attendance can be recorded on the day of the class.",
+      "attendanceSaved": "Attendance saved."
+    },
+    "profile": {
+      "subtitle": "Your public coach profile.",
+      "viewPublic": "View public profile"
+    }
+  },
+  "admin": {
+    "common": {
+      "empty": "No records found.",
+      "search": "Search…",
+      "allStatuses": "All statuses",
+      "all": "All",
+      "inactive": "Inactive",
+      "view": "View",
+      "visibleOnSite": "Visible on site",
+      "created": "{{entity}} created.",
+      "updated": "{{entity}} updated.",
+      "deleted": "{{entity}} deleted.",
+      "deleteTitle": "Delete {{entity}}?",
+      "deleteText": "\"{{name}}\" will be permanently deleted. This cannot be undone."
+    },
+    "entities": {
+      "member": "Member",
+      "trainer": "Trainer",
+      "plan": "Plan",
+      "program": "Program",
+      "exercise": "Exercise",
+      "class": "Class",
+      "transformation": "Transformation",
+      "post": "Post",
+      "testimonial": "Testimonial",
+      "message": "Message"
+    },
+    "fields": {
+      "member": "Member",
+      "name": "Name",
+      "membership": "Membership",
+      "description": "Description",
+      "title": "Title"
+    },
+    "nav": {
+      "dashboard": "Dashboard",
+      "members": "Members",
+      "trainers": "Trainers",
+      "subscriptions": "Subscriptions",
+      "payments": "Payments",
+      "plans": "Membership plans",
+      "programs": "Programs",
+      "exercises": "Exercise library",
+      "classes": "Classes",
+      "transformations": "Transformations",
+      "blog": "Blog",
+      "testimonials": "Testimonials",
+      "messages": "Messages",
+      "account": "My account"
+    },
+    "dashboard": {
+      "subtitle": "Gym performance at a glance.",
+      "activeMembers": "Active members",
+      "ofTotal": "of {{total}} total members",
+      "revenue": "Revenue this month",
+      "newMembers": "New members",
+      "lastMonth": "{{count}} last month",
+      "expiring": "Expiring soon",
+      "withinDays": "within {{days}} days",
+      "pendingSubs": "Pending subscriptions",
+      "pendingPayments": "Pending payments",
+      "unread": "Unread messages",
+      "revenueChart": "Monthly revenue (last 12 months)",
+      "byPlan": "Active members by plan",
+      "membersChart": "New members per month",
+      "byStatus": "Subscriptions by status",
+      "expiringList": "Memberships expiring soon",
+      "noExpiring": "No memberships expire in the next days.",
+      "vsLastMonth": "vs last month"
+    },
+    "members": {
+      "subtitle": "Manage member accounts, trainers and memberships.",
+      "new": "New member",
+      "edit": "Edit member",
+      "allStates": "All memberships",
+      "allTrainers": "All trainers",
+      "anyAccount": "Any account",
+      "activeAccounts": "Active accounts",
+      "disabledAccounts": "Disabled accounts",
+      "disable": "Disable account",
+      "enable": "Enable account",
+      "joined": "Joined",
+      "account": "Account",
+      "accountActive": "Account active (can log in)",
+      "disabled": "Account disabled.",
+      "enabled": "Account enabled."
+    },
+    "trainers": {
+      "subtitle": "Coaches, their profiles and workload.",
+      "new": "New trainer",
+      "edit": "Edit trainer",
+      "specialty": "Specialty",
+      "visible": "Active (shown on the website)",
+      "members": "Members",
+      "classes": "Classes"
+    },
+    "plans": {
+      "subtitle": "Pricing shown on the website and used for subscriptions.",
+      "new": "New plan",
+      "edit": "Edit plan",
+      "months": "Months",
+      "price": "Price",
+      "features": "Features",
+      "featuresHint": "One feature per line",
+      "order": "Display order"
+    },
+    "programs": {
+      "subtitle": "Training programs shown on the website.",
+      "new": "New program",
+      "edit": "Edit program",
+      "goal": "Goal",
+      "weeks": "Duration (weeks)"
+    },
+    "exercises": {
+      "subtitle": "Exercises trainers use to build workout plans.",
+      "new": "New exercise",
+      "edit": "Edit exercise",
+      "muscle": "Muscle group",
+      "equipment": "Equipment",
+      "video": "Video URL"
+    },
+    "classes": {
+      "subtitle": "Weekly group class timetable.",
+      "new": "New class",
+      "edit": "Edit class",
+      "allDays": "All days",
+      "day": "Day",
+      "time": "Time",
+      "duration": "Duration (min)",
+      "capacity": "Capacity",
+      "location": "Location"
+    },
+    "subscriptions": {
+      "subtitle": "Activate, renew and cancel memberships.",
+      "expiringOnly": "Expiring within 7 days",
+      "new": "New subscription",
+      "period": "Period",
+      "activate": "Activate",
+      "renew": "Renew",
+      "addPayment": "Record payment",
+      "cancel": "Cancel subscription",
+      "searchMember": "Search by name or email…",
+      "startHint": "Leave empty to start today, or right after the current membership ends.",
+      "activateNow": "Activate now",
+      "activateNowHint": "Marks the payment as completed. Untick to create a pending request.",
+      "createDone": "Subscription created.",
+      "renewDone": "Subscription renewed.",
+      "paymentDone": "Payment recorded.",
+      "activated": "Subscription activated.",
+      "cancelTitle": "Cancel subscription?",
+      "cancelText": "{{member}}’s {{plan}} membership will be cancelled.",
+      "cancelled": "Subscription cancelled."
+    },
+    "payments": {
+      "subtitle": "All payments received and pending.",
+      "allMethods": "All methods",
+      "from": "From",
+      "to": "To",
+      "updated": "Payment updated."
+    },
+    "transformations": {
+      "subtitle": "Before & after results shown on the website.",
+      "new": "New transformation",
+      "edit": "Edit transformation",
+      "featured": "Featured",
+      "featuredHint": "Feature on the home page",
+      "imagesRequired": "Please upload both the before and after photos."
+    },
+    "blog": {
+      "subtitle": "Articles published on the website.",
+      "new": "New post",
+      "edit": "Edit post",
+      "published": "Published",
+      "draft": "Draft",
+      "slugHint": "Generated from the title if empty",
+      "publishDate": "Publish date",
+      "summary": "Summary",
+      "content": "Content",
+      "preview": "Preview",
+      "htmlHint": "HTML is supported (h2, p, strong, ul/li, blockquote, a, img). Scripts are removed automatically.",
+      "publish": "Published (visible on the website)"
+    },
+    "testimonials": {
+      "subtitle": "Member quotes shown on the home page.",
+      "new": "New testimonial",
+      "edit": "Edit testimonial",
+      "role": "Role / label",
+      "quote": "Quote",
+      "rating": "Rating"
+    },
+    "messages": {
+      "subtitle": "Messages sent from the contact form.",
+      "unread": "Unread",
+      "empty": "No messages.",
+      "message": "Message",
+      "markUnread": "Mark as unread",
+      "reply": "Reply by email"
+    }
+  }
+}

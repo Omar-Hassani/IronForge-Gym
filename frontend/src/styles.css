@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ Design tokens */
+@theme {
+  --color-ink-950: #0a0a0a;
+  --color-ink-900: #111111;
+  --color-ink-850: #161616;
+  --color-ink-800: #1c1c1c;
+  --color-ink-700: #262626;
+  --color-ink-600: #333333;
+  --color-ink-500: #525252;
+  --color-ink-400: #8a8a8a;
+  --color-ink-300: #b3b3b3;
+  --color-ink-100: #f2f2f2;
+
+  --color-brand-700: #b3121f;
+  --color-brand-600: #c8141f;
+  --color-brand-500: #e11d2e;
+  --color-brand-400: #ff3b4b;
+  --color-ember-500: #ff6a00;
+
+  --font-sans: "Inter", "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Oswald", "Cairo", ui-sans-serif, sans-serif;
+
+  --animate-fade-up: fade-up 0.6s ease-out both;
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
+/* Arabic uses Cairo for everything (Oswald/Inter have no Arabic glyphs). */
+html[lang="ar"] {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cairo", ui-sans-serif, sans-serif;
+}
+
+/* ------------------------------------------------------------------ Base */
+@layer base {
+  html { color-scheme: dark; scroll-behavior: smooth; }
+  html, body { overflow-x: clip; } /* decorative offsets must never cause horizontal scrolling */
+  body {
+    @apply bg-ink-950 text-ink-100 font-sans antialiased;
+    min-height: 100vh;
+  }
+  h1, h2, h3, h4 { @apply font-display tracking-wide; }
+  html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3, html[lang="ar"] h4 { letter-spacing: 0; }
+  ::selection { @apply bg-brand-500 text-white; }
+  a { @apply transition-colors; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-brand-500; }
+  img { @apply max-w-full; }
+}
+
+/* ------------------------------------------------------------------ Base utilities (re-usable via @apply) */
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-2.5 text-sm font-bold uppercase tracking-wider
+    transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer select-none;
+}
+@utility card {
+  @apply rounded-xl border border-ink-700 bg-ink-900;
+}
+@utility badge {
+  @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold;
+}
+
+/* ------------------------------------------------------------------ Components */
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+
+  html[lang="ar"] .btn { @apply tracking-normal normal-case text-base; }
+  .btn-primary { @apply btn bg-brand-500 text-white shadow-lg shadow-brand-500/20 hover:bg-brand-400 hover:shadow-brand-500/40 active:scale-[0.98]; }
+  .btn-outline { @apply btn border border-ink-600 text-ink-100 hover:border-brand-500 hover:text-brand-400; }
+  .btn-ghost { @apply btn text-ink-300 hover:bg-ink-800 hover:text-white; }
+  .btn-danger { @apply btn bg-red-700/90 text-white hover:bg-red-600; }
+  .btn-sm { @apply px-3 py-1.5 text-xs; }
+  .btn-lg { @apply px-7 py-3.5 text-base; }
+
+  .card-hover { @apply card transition-all duration-300 hover:-translate-y-1 hover:border-brand-500/60 hover:shadow-xl hover:shadow-brand-500/10; }
+
+  .form-label { @apply mb-1.5 block text-sm font-semibold text-ink-300; }
+  .form-control {
+    @apply block w-full rounded-md border border-ink-600 bg-ink-850 px-3.5 py-2.5 text-ink-100 placeholder:text-ink-500
+      transition focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30;
+  }
+  .form-control.ng-invalid.ng-touched { @apply border-red-500 focus:ring-red-500/30; }
+  select.form-control { @apply cursor-pointer; }
+  .form-error { @apply mt-1 text-xs text-red-400; }
+
+  .badge-brand { @apply badge bg-brand-500/15 text-brand-400 ring-1 ring-brand-500/30; }
+  .badge-success { @apply badge bg-emerald-500/15 text-emerald-400 ring-1 ring-emerald-500/30; }
+  .badge-warning { @apply badge bg-amber-500/15 text-amber-400 ring-1 ring-amber-500/30; }
+  .badge-muted { @apply badge bg-ink-700 text-ink-300; }
+
+  .text-gradient { @apply bg-gradient-to-r from-brand-500 to-ember-500 bg-clip-text text-transparent; }
+  .eyebrow { @apply text-sm font-bold uppercase tracking-[0.25em] text-brand-500; }
+  html[lang="ar"] .eyebrow { @apply tracking-normal; }
+
+  /* Rich text from the blog editor */
+  .prose-gym { @apply text-ink-300 leading-8; }
+  .prose-gym h2 { @apply mt-8 mb-3 text-2xl font-bold text-white; }
+  .prose-gym h3 { @apply mt-6 mb-2 text-xl font-bold text-white; }
+  .prose-gym p { @apply mb-4; }
+  .prose-gym ul { @apply mb-4 list-disc ps-6; }
+  .prose-gym ol { @apply mb-4 list-decimal ps-6; }
+  .prose-gym a { @apply text-brand-400 underline; }
+  .prose-gym img { @apply my-6 rounded-lg; }
+  .prose-gym blockquote { @apply my-6 border-s-4 border-brand-500 ps-4 italic text-ink-100; }
+}
+
+/* Thin dark scrollbars */
+* { scrollbar-width: thin; scrollbar-color: #333 transparent; }
