@@ -14,7 +14,13 @@ Bilingual (Arabic RTL / English LTR) · public marketing site · member, trainer
 [![SQL Server](https://img.shields.io/badge/SQL%20Server-EF%20Core%209-CC2927?logo=microsoftsqlserver&logoColor=white)](https://learn.microsoft.com/ef/core/)
 [![JWT](https://img.shields.io/badge/Auth-JWT%20%2B%20Identity-000000?logo=jsonwebtokens&logoColor=white)](https://jwt.io/)
 
-[Features](#-features) · [Tech stack](#-tech-stack) · [Architecture](#-architecture) · [Quick start](#-quick-start) · [Demo accounts](#-demo-accounts) · [API](#-api-overview) · [Deployment](#-production-deployment) · [العربية](#-نظرة-عامة-بالعربية)
+<br/>
+
+<img src="docs/screenshots/home-en.jpg" alt="IronForge Gym home page" width="100%"/>
+
+<br/>
+
+[Screenshots](#-screenshots) · [Features](#-features) · [Tech stack](#-tech-stack) · [Architecture](#-architecture) · [Quick start](#-quick-start) · [Demo accounts](#-demo-accounts) · [API](#-api-overview) · [Deployment](#-production-deployment) · [العربية](#-نظرة-عامة-بالعربية)
 
 </div>
 
@@ -30,6 +36,59 @@ brings in new members with dashboards for each role:
 - **Admins** run the business: memberships, payments, content and analytics.
 
 The whole UI works in **Arabic (RTL)** and **English (LTR)**, and you can switch languages at any time.
+
+---
+
+## 📸 Screenshots
+
+### 🌐 Public website
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/schedule.jpg" alt="Class schedule"/><p align="center"><b>Weekly class schedule with online booking</b></p></td>
+<td width="50%"><img src="docs/screenshots/plans.jpg" alt="Membership plans"/><p align="center"><b>Membership plans</b></p></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/trainers.jpg" alt="Trainers"/><p align="center"><b>Trainers</b></p></td>
+<td width="50%"><img src="docs/screenshots/transformations.jpg" alt="Transformations"/><p align="center"><b>Before / after transformations</b></p></td>
+</tr>
+</table>
+
+### 🌍 Arabic (RTL) and mobile
+
+<table>
+<tr>
+<td width="70%" valign="top"><img src="docs/screenshots/home-ar.jpg" alt="Arabic home page"/><p align="center"><b>Full Arabic right-to-left layout</b></p></td>
+<td width="30%" valign="top"><img src="docs/screenshots/mobile-home.jpg" alt="Mobile home page"/><p align="center"><b>Responsive on mobile</b></p></td>
+</tr>
+</table>
+
+### 🛡️ Admin dashboard
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/admin-dashboard.jpg" alt="Admin dashboard"/><p align="center"><b>KPIs and revenue charts</b></p></td>
+<td width="50%"><img src="docs/screenshots/admin-members.jpg" alt="Admin members"/><p align="center"><b>Member management</b></p></td>
+</tr>
+</table>
+
+### 🙋 Member and 🧑‍🏫 trainer dashboards
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/member-progress.jpg" alt="Member progress"/><p align="center"><b>Member progress charts</b></p></td>
+<td width="50%"><img src="docs/screenshots/member-workout.jpg" alt="Member workout plan"/><p align="center"><b>Member weekly workout plan</b></p></td>
+</tr>
+<tr>
+<td colspan="2"><img src="docs/screenshots/trainer-overview.jpg" alt="Trainer dashboard"/><p align="center"><b>Trainer dashboard</b></p></td>
+</tr>
+</table>
+
+<details>
+<summary><b>📜 Full home page (click to expand)</b></summary>
+<br/>
+<img src="docs/screenshots/home-full-en.jpg" alt="Full home page"/>
+</details>
 
 ---
 
@@ -395,6 +454,8 @@ cd frontend && npx ng build
 <div dir="rtl">
 
 **IronForge Gym** منصة متكاملة لإدارة صالة كمال أجسام، بواجهة ثنائية اللغة (العربية من اليمين لليسار والإنجليزية من اليسار لليمين).
+
+<img src="docs/screenshots/home-ar.jpg" alt="الصفحة الرئيسية بالعربية" width="100%"/>
 
 **المكونات الرئيسية:**
 
